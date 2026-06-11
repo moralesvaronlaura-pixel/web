@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centollo - Restaurante Gourmet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Centollo/css/style.css">
+</head>
+<body>
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <h1>Centollo</h1>
+        <p>Restaurante Gourmet</p>
+      </a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="./paginas/menu.html">Menú</a>
+        <a href="./paginas/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <!-- SLIDER DE IMÁGENES -->
+    <section class="white-bg">
+      <div class="container">
+        <div class="slider-container" id="slider-container">
+          <div class="slider-wrapper">            <img src="imagenes/centolla.jpg" alt="Plato Principal" class="slider-image active">
+            <img src="imagenes/1.jpg" alt="Ambiente" class="slider-image">
+            <img src="imagenes/2.jpg" alt="Postre" class="slider-image">
+            <img src="imagenes/3.jpg" alt="Bebidas" class="slider-image">
+            <img src="imagenes/4.jpg" alt="Entrada" class="slider-image">
+          </div>
+          <button class="slider-button prev"></button>
+          <button class="slider-button next"></button>
+          <div class="slider-controls">
+            <button class="slider-dot active"></button>
+            <button class="slider-dot"></button>
+            <button class="slider-dot"></button>
+            <button class="slider-dot"></button>
+            <button class="slider-dot"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIENVENIDA -->
+    <section class="white-bg bordered">
+      <div class="container" style="max-width: 800px; margin: 0 auto;">
+        <h2 class="text-center">Bienvenido a Centollo</h2>
+        <p class="text-center" style="font-size: 1.125rem; margin-bottom: 2rem;">
+          Descubre una experiencia gastronómica única donde la creatividad culinaria se encuentra 
+          con la elegancia. Cada plato es una obra de arte diseñada para deleitar tus sentidos y 
+          transportarte a nuevas alturas de sabor.
+        </p>
+        <div class="flex flex-center" style="gap: 1rem;">
+          <a href="menu.html" class="btn btn-primary">Ver Menú</a>
+          <a href="contacto.html" class="btn btn-secondary">Reservar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARACTERÍSTICAS -->
+    <section class="light-bg">
+      <div class="container">
+        <h2 class="text-center mb-4">¿Por qué elegirnos?</h2>
+        <div class="grid grid-3">
+          <div class="text-center">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">🌿</div>
+            <h3>Ingredientes Premium</h3>
+            <p>Seleccionamos los mejores ingredientes frescos de proveedores locales e internacionales.</p>
+          </div>
+          <div class="text-center">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">👨‍🍳</div>
+            <h3>Chefs Expertos</h3>
+            <p>Nuestro equipo de chefs tiene experiencia internacional en alta cocina.</p>
+          </div>
+          <div class="text-center">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">✨</div>
+            <h3>Ambiente Elegante</h3>
+            <p>Disfruta de un ambiente sofisticado y acogedor para tus momentos especiales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIOS -->
+    <section class="white-bg bordered">
+      <div class="container" style="max-width: 600px; margin: 0 auto;">
+        <h2 class="text-center mb-4">Horarios de Atención</h2>
+        <div class="grid grid-2">
+          <div class="text-center">
+            <h3 style="font-size: 1.125rem;">Martes a Jueves</h3>
+            <p>12:00 PM - 11:00 PM</p>
+          </div>
+          <div class="text-center">
+            <h3 style="font-size: 1.125rem;">Viernes y Sábado</h3>
+            <p>12:00 PM - 12:00 AM</p>
+          </div>
+          <div class="text-center">
+            <h3 style="font-size: 1.125rem;">Domingo</h3>
+            <p>12:00 PM - 10:00 PM</p>
+          </div>
+          <div class="text-center">
+            <h3 style="font-size: 1.125rem;">Lunes</h3>
+            <p class="text-muted">Cerrado</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Información del restaurante -->
+        <div class="footer-section">
+          <h3>Entre Nubes</h3>
+          <p>Experiencia gastronómica única con los mejores sabores y presentaciones elegantes.</p>
+          <p style="margin-top: 1rem; font-size: 0.75rem;">© 2026 Entre Nubes. Todos los derechos reservados.</p>
+        </div>
+
+        <!-- Enlaces rápidos -->
+        <div class="footer-section">
+          <h3>Enlaces</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <p>📞 +57 (1) 2345-6789</p>
+          <p>📧 info@entrenubres.com</p>
+          <p>📍 Cra. 7 #125-50, Bogotá</p>
+          <p>🕐 Mar-Dom: 12:00 - 23:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Hecho con ❤️ para los amantes de la buena comida</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
